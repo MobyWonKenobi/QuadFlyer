@@ -1,0 +1,70 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\1107794\\OneDrive - Lake Washington School District\\Video Games\\Unity\\QuadFlyer\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C6C5E65A-8AC6-9E30-7594-33B925CFC790}|Assembly-CSharp.csproj|C:\\Users\\1107794\\OneDrive - Lake Washington School District\\Video Games\\Unity\\QuadFlyer\\assets\\scripts\\playercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C6C5E65A-8AC6-9E30-7594-33B925CFC790}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\playercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6C5E65A-8AC6-9E30-7594-33B925CFC790}|Assembly-CSharp.csproj|c:\\users\\1107794\\onedrive - lake washington school district\\video games\\unity\\quadflyer\\assets\\scripts\\propspin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C6C5E65A-8AC6-9E30-7594-33B925CFC790}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\propspin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6C5E65A-8AC6-9E30-7594-33B925CFC790}|Assembly-CSharp.csproj|C:\\Users\\1107794\\OneDrive - Lake Washington School District\\Video Games\\Unity\\QuadFlyer\\assets\\scripts\\spawnmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C6C5E65A-8AC6-9E30-7594-33B925CFC790}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\spawnmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "PropSpin.cs",
+              "DocumentMoniker": "C:\\Users\\1107794\\OneDrive - Lake Washington School District\\Video Games\\Unity\\QuadFlyer\\Assets\\Scripts\\PropSpin.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\PropSpin.cs",
+              "ToolTip": "C:\\Users\\1107794\\OneDrive - Lake Washington School District\\Video Games\\Unity\\QuadFlyer\\Assets\\Scripts\\PropSpin.cs",
+              "RelativeToolTip": "Assets\\Scripts\\PropSpin.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAABNAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-21T20:10:07.496Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "PlayerController.cs",
+              "DocumentMoniker": "C:\\Users\\1107794\\OneDrive - Lake Washington School District\\Video Games\\Unity\\QuadFlyer\\Assets\\Scripts\\PlayerController.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\PlayerController.cs",
+              "ToolTip": "C:\\Users\\1107794\\OneDrive - Lake Washington School District\\Video Games\\Unity\\QuadFlyer\\Assets\\Scripts\\PlayerController.cs",
+              "RelativeToolTip": "Assets\\Scripts\\PlayerController.cs",
+              "ViewState": "AgIAAL8AAAAAAAAAAAAAAGYAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-20T20:39:18.806Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "SpawnManager.cs",
+              "DocumentMoniker": "C:\\Users\\1107794\\OneDrive - Lake Washington School District\\Video Games\\Unity\\QuadFlyer\\Assets\\Scripts\\SpawnManager.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\SpawnManager.cs",
+              "ToolTip": "C:\\Users\\1107794\\OneDrive - Lake Washington School District\\Video Games\\Unity\\QuadFlyer\\Assets\\Scripts\\SpawnManager.cs",
+              "RelativeToolTip": "Assets\\Scripts\\SpawnManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-19T21:20:09.629Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
